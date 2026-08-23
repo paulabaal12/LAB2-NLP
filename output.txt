@@ -1,88 +1,84 @@
-Embeddings generados: 22 oraciones, 384 dimensiones
-
-======================================================================
+Cargando modelo de embeddings...
+Loading weights: 100%|██████████████████████████████████████████████████████████████████████████████████████████████| 199/199 [00:00<00:00, 1785.89it/s]
+Generando embeddings del corpus...
+Corpus: 32 oraciones
+Dimension de embeddings: 384
+====================================================================================================
 CONSULTA: ¿Dónde compro boletos para un concierto?
-======================================================================
+====================================================================================================
 
---- Búsqueda semántica (embeddings, top-3) ---
-  [0.5018] (08) Los precios de las entradas VIP incluyen acceso al soundcheck y mercancía exclusiva.
-  [0.5000] (01) Las entradas para el concierto de Bad Bunny se agotaron en menos de una hora.
-  [0.4382] (14) Los organizadores habilitaron transporte gratuito desde el centro hacia el estadio.
+Busqueda semantica
+Consulta: ¿Dónde compro boletos para un concierto?
+  1. score=0.5018 | Los precios de las entradas VIP incluyen acceso al soundcheck y mercancía exclusiva.
+  2. score=0.5000 | Las entradas para el concierto de Bad Bunny se agotaron en menos de una hora.
+  3. score=0.4382 | Los organizadores habilitaron transporte gratuito desde el centro hacia el estadio.
 
---- Búsqueda por palabras clave (top-3) ---
-  [1 coincidencias] (01) Las entradas para el concierto de Bad Bunny se agotaron en menos de una hora.
-  [1 coincidencias] (04) Karol G cerró su concierto con un popurrí de sus éxitos más famosos.
-  [1 coincidencias] (05) La preventa de boletos para Coldplay inicia el próximo lunes a las diez de la mañana.
+Busqueda por palabras clave
+Consulta: ¿Dónde compro boletos para un concierto?
+  1. score=1 | coincidencias=concierto | Las entradas para el concierto de Bad Bunny se agotaron en menos de una hora.
+  2. score=1 | coincidencias=concierto | Karol G cerró su concierto con un popurrí de sus éxitos más famosos.
+  3. score=1 | coincidencias=boletos | La preventa de boletos para Coldplay inicia el próximo lunes a las diez de la mañana.
 
-======================================================================
+====================================================================================================
 CONSULTA: problemas técnicos durante el show
-======================================================================
+====================================================================================================
 
---- Búsqueda semántica (embeddings, top-3) ---
-  [0.5079] (02) El escenario del show de Dua Lipa tenía pantallas LED gigantes y pirotecnia.
-  [0.4588] (13) El concierto comenzó con media hora de retraso por fallas en el sistema de luces.
-  [0.4507] (06) El sonido del concierto fue criticado por problemas técnicos en las primeras canciones.
+Busqueda semantica
+Consulta: problemas técnicos durante el show
+  1. score=0.5079 | El escenario del show de Dua Lipa tenía pantallas LED gigantes y pirotecnia.
+  2. score=0.4588 | El concierto comenzó con media hora de retraso por fallas en el sistema de luces.
+  3. score=0.4507 | El sonido del concierto fue criticado por problemas técnicos en las primeras canciones.
 
---- Búsqueda por palabras clave (top-3) ---
-  [2 coincidencias] (06) El sonido del concierto fue criticado por problemas técnicos en las primeras canciones.
-  [1 coincidencias] (02) El escenario del show de Dua Lipa tenía pantallas LED gigantes y pirotecnia.
-  [0 coincidencias] (00) Taylor Swift anunció tres fechas de su gira en el estadio nacional.
+Busqueda por palabras clave
+Consulta: problemas técnicos durante el show
+  1. score=2 | coincidencias=problemas, técnicos | El sonido del concierto fue criticado por problemas técnicos en las primeras canciones.
+  2. score=1 | coincidencias=show | El escenario del show de Dua Lipa tenía pantallas LED gigantes y pirotecnia.
+  3. score=1 | coincidencias=show | El vestuario de Taylor Swift cambió más de diez veces durante el show.
 
-======================================================================
+====================================================================================================
 CONSULTA: artistas que cantaron en español
-======================================================================
+====================================================================================================
 
---- Búsqueda semántica (embeddings, top-3) ---
-  [0.5405] (12) Ariana Grande interpretó una balada acústica que hizo llorar a los asistentes.
-  [0.5128] (15) Billie Eilish agradeció en español a sus seguidores guatemaltecos.
-  [0.4623] (17) El coro de miles de personas cantando a capela fue el momento más emotivo de la noche.
+Busqueda semantica
+Consulta: artistas que cantaron en español
+  1. score=0.5642 | El público coreó en español cada canción del setlist durante todo el concierto.
+  2. score=0.5405 | Ariana Grande interpretó una balada acústica que hizo llorar a los asistentes.
+  3. score=0.5392 | Rosalía cantó su repertorio completo en español y sorprendió con una frase en catalán.
 
---- Búsqueda por palabras clave (top-3) ---
-  [1 coincidencias] (15) Billie Eilish agradeció en español a sus seguidores guatemaltecos.
-  [0 coincidencias] (00) Taylor Swift anunció tres fechas de su gira en el estadio nacional.
-  [0 coincidencias] (01) Las entradas para el concierto de Bad Bunny se agotaron en menos de una hora.
+Busqueda por palabras clave
+Consulta: artistas que cantaron en español
+  1. score=1 | coincidencias=español | Billie Eilish agradeció en español a sus seguidores guatemaltecos.
+  2. score=1 | coincidencias=español | Rosalía cantó su repertorio completo en español y sorprendió con una frase en catalán.
+  3. score=1 | coincidencias=español | El público coreó en español cada canción del setlist durante todo el concierto.
 
-======================================================================
+====================================================================================================
 CONSULTA: cuánto cuestan las entradas
-======================================================================
+====================================================================================================
 
---- Búsqueda semántica (embeddings, top-3) ---
-  [0.6533] (08) Los precios de las entradas VIP incluyen acceso al soundcheck y mercancía exclusiva.
-  [0.6024] (21) Los boletos de reventa se vendían al triple del precio original en internet.
-  [0.5123] (01) Las entradas para el concierto de Bad Bunny se agotaron en menos de una hora.
+Busqueda semantica
+Consulta: cuánto cuestan las entradas
+  1. score=0.6533 | Los precios de las entradas VIP incluyen acceso al soundcheck y mercancía exclusiva.
+  2. score=0.6024 | Los boletos de reventa se vendían al triple del precio original en internet.
+  3. score=0.5123 | Las entradas para el concierto de Bad Bunny se agotaron en menos de una hora.
 
---- Búsqueda por palabras clave (top-3) ---
-  [1 coincidencias] (01) Las entradas para el concierto de Bad Bunny se agotaron en menos de una hora.
-  [1 coincidencias] (08) Los precios de las entradas VIP incluyen acceso al soundcheck y mercancía exclusiva.
-  [0 coincidencias] (00) Taylor Swift anunció tres fechas de su gira en el estadio nacional.
+Busqueda por palabras clave
+Consulta: cuánto cuestan las entradas
+  1. score=1 | coincidencias=entradas | Las entradas para el concierto de Bad Bunny se agotaron en menos de una hora.
+  2. score=1 | coincidencias=entradas | Los precios de las entradas VIP incluyen acceso al soundcheck y mercancía exclusiva.
+  3. score=0 | coincidencias=sin coincidencias | Taylor Swift anunció tres fechas de su gira en el estadio nacional.
 
-======================================================================
+====================================================================================================
 CONSULTA: momentos emocionantes con el público
-======================================================================
+====================================================================================================
 
---- Búsqueda semántica (embeddings, top-3) ---
-  [0.4023] (17) El coro de miles de personas cantando a capela fue el momento más emotivo de la noche.
-  [0.3548] (03) Los fans acamparon dos días afuera del estadio para estar en primera fila.
-  [0.3444] (20) El artista lanzó confeti dorado sobre el público durante la última canción.
+Busqueda semantica
+Consulta: momentos emocionantes con el público
+  1. score=0.5568 | El artista hizo su entrada al escenario entre aplausos y luces de colores.
+  2. score=0.5025 | Muchos fans se abrazaron y lloraron durante el cierre emotivo del concierto.
+  3. score=0.4260 | El público lloró de emoción cuando Sabrina Carpenter cantó su canción más popular.
 
---- Búsqueda por palabras clave (top-3) ---
-  [1 coincidencias] (07) Shakira sorprendió al público invitando a un artista local al escenario.
-  [1 coincidencias] (16) La banda telonera calentó al público con versiones de clásicos del pop.
-  [1 coincidencias] (20) El artista lanzó confeti dorado sobre el público durante la última canción.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Busqueda por palabras clave
+Consulta: momentos emocionantes con el público
+  1. score=1 | coincidencias=público | Shakira sorprendió al público invitando a un artista local al escenario.
+  2. score=1 | coincidencias=público | La banda telonera calentó al público con versiones de clásicos del pop.
+  3. score=1 | coincidencias=público | El artista lanzó confeti dorado sobre el público durante la última canción.
